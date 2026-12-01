@@ -9,6 +9,7 @@ if typing.TYPE_CHECKING:
     from .res_bank import ResPartnerBank
     from .res_country import Country, CountryState
     from .res_company import Company as ResCompany
+    
 
 class Student(models.Model):
     _name = 'student.management'
